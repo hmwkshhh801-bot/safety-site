@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAFETY - private space behind a calculator</title>
+<meta name="description" content="SAFETY is an Android app that looks like a calculator and opens a private space behind a PIN, where you can hide apps and keep photos, videos and files encrypted on your device.">
+<style>
+  :root {
+    --bg: #0f1115;
+    --panel: #171a21;
+    --text: #e8eaee;
+    --muted: #a2a9b6;
+    --line: #262b35;
+    --accent: #4f8cff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 22px 72px;
+  }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+  .icon {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: var(--panel); border: 1px solid var(--line);
+    display: grid; place-items: center;
+    font-size: 20px; font-weight: 700; color: var(--accent);
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0; letter-spacing: -0.02em; }
+  .tag { color: var(--muted); margin: 6px 0 0; font-size: 15px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-inline-start: 22px; }
+  li { margin-bottom: 8px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin: 20px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 46px; padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 14px;
+  }
+  .ar { direction: rtl; text-align: right; }
+  .ar ul { padding-inline-start: 0; padding-inline-end: 22px; }
+  .divider { height: 1px; background: var(--line); margin: 40px 0 0; border: 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="icon" aria-hidden="true">S</div>
+    <div>
+      <h1>SAFETY</h1>
+      <p class="tag">A private space hidden behind a working calculator</p>
+    </div>
+  </header>
+
+  <p>SAFETY is an Android app. When you open it, you see a calculator that works like a normal calculator. Enter your PIN on it and a private space opens.</p>
+
+  <h2>What is inside the private space</h2>
+  <ul>
+    <li>Hide apps on your phone so they do not show in your usual app list. They open from inside SAFETY only.</li>
+    <li>Keep photos, videos and files in an encrypted vault on your phone.</li>
+    <li>Lock the private space with a PIN that only you know.</li>
+  </ul>
+
+  <h2>Where your data stays</h2>
+  <p>Your vault lives on your own phone and is encrypted there. SAFETY has no ads, no analytics and no tracking. Nothing is sold and nothing is shared with third parties.</p>
+
+  <div class="card">
+    <p><strong>Optional Google Drive backup.</strong> If you turn backups on yourself, SAFETY copies your encrypted vault into your own Google Drive so you can restore it. SAFETY asks Google only for the <em>drive.file</em> permission, which means it can create and read only the files it made itself. It cannot see any other file in your Drive. The backup is encrypted on your phone before it is uploaded, so the file in Drive is encrypted too. If you never turn backups on, nothing is uploaded anywhere.</p>
+  </div>
+
+  <h2>Deleting your data</h2>
+  <p>You can delete your backups from your own Google Drive at any time, the same way you delete any other file. Uninstalling SAFETY removes the local vault from your phone.</p>
+
+  <h2>Privacy policy</h2>
+  <p>The full policy, in English and Arabic, is on the <a href="privacy.html">privacy policy page</a>.</p>
+
+  <footer>
+    <p>Developer contact: <a href="mailto:reda.saber.tehami@gmail.com">reda.saber.tehami@gmail.com</a></p>
+    <p>SAFETY is an Android app. This site has two pages: this one and the privacy policy.</p>
+  </footer>
+
+  <hr class="divider">
+
+  <section class="ar" lang="ar" dir="rtl">
+    <h2>بالعربية</h2>
+    <p>تطبيق SAFETY تطبيق أندرويد. لما تفتحه تلاقي آلة حاسبة شغالة عادي. تدخل الرقم السري عليها، يفتح لك مكان خاص.</p>
+    <p>داخل المكان الخاص تقدر تخفي تطبيقات من قائمة تطبيقات الموبايل، وتحفظ صور وفيديوهات وملفات في خزنة مشفّرة على تليفونك. الخزنة كلها على تليفونك ومشفّرة عليه، ومفيش إعلانات ولا تتبع ولا تحليل استخدام، ومفيش أي بيانات بتتبيع أو بتتشارك مع أي طرف تاني.</p>
+    <p>النسخ الاحتياطي على جوجل درايف اختياري وبس لما تفتحه بنفسك: التطبيق يرفع نسخة مشفّرة من الخزنة على حسابك انت في درايف. الصلاحية الوحيدة اللي التطبيق بيطلبها من جوجل هي <em>drive.file</em>، ومعناها إنه يقدر ينشئ ويقرأ الملفات اللي هو عملها بنفسه بس، ومش شايف أي ملف تاني في درايف. والتشفير بيحصل على تليفونك قبل الرفع. لو مفتحتش النسخ الاحتياطي، مفيش أي حاجة بتترفع.</p>
+    <p>تقدر تحذف النسخ الاحتياطية من حسابك في درايف في أي وقت، زي أي ملف تاني. ولو شلت التطبيق من على تليفونك، الخزنة المحلية بتتمسح.</p>
+    <p>سياسة الخصوصية الكاملة بالإنجليزي والعربي في <a href="privacy.html">صفحة سياسة الخصوصية</a>.</p>
+    <p>للتواصل: <a href="mailto:reda.saber.tehami@gmail.com">reda.saber.tehami@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
